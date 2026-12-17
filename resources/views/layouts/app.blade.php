@@ -142,7 +142,7 @@
             </div>
 
             {{-- Mobile category strip: the desktop nav is hidden on small screens. --}}
-            <div class="md:hidden border-t border-gray-100 overflow-x-auto">
+            <div class="desktop-hide border-t border-gray-100 overflow-x-auto">
                 <div class="flex items-center gap-4 px-4 py-2 text-sm whitespace-nowrap">
                     @foreach($navCategories as $navCategory)
                         <a href="{{ route('category.show', $navCategory) }}" class="text-gray-700 hover:text-senegal-red">{{ $navCategory->name_fr }}</a>
